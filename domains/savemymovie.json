@@ -1,0 +1,1 @@
+{"$schema": "../schema/domain.schema.json", "owner": {"github": "harpreetmailsgh"}, "description": "Save My Movie: free iPhone app that saves every movie from a YouTube Short to your watchlist", "records": {"CNAME": "harpreetmailsgh.github.io"}}
