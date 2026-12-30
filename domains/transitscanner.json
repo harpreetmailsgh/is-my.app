@@ -1,0 +1,1 @@
+{"$schema": "../schema/domain.schema.json", "owner": {"github": "harpreetmailsgh"}, "description": "Transit Scanner: iPhone app for live GO Train platforms, departures and delays in the GTA", "records": {"CNAME": "harpreetmailsgh.github.io"}}
